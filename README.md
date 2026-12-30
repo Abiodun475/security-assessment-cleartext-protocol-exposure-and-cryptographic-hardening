@@ -1,0 +1,1 @@
+# security-assessment-cleartext-protocol-exposure-and-cryptographic-hardening
